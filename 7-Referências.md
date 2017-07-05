@@ -1,0 +1,6 @@
+* [Signavio](https://www.signavio.com/)
+* [Pentaho Business Intelligence](http://community.pentaho.com/)
+* [Pentaho Data Integration](http://community.pentaho.com/projects/data-integration/) 
+* [Mondrian](http://community.pentaho.com/projects/mondrian/)
+* [SQL Power Architect](http://software.sqlpower.ca/page/architect)
+* [draw.io](https://www.draw.io/)
