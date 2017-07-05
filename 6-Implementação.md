@@ -10,6 +10,11 @@ Feito pelo software Modrian. O campo quantidade representa a quantidade de movim
 ![](https://1.bp.blogspot.com/-ZALzANWXBA8/WV1qphoWm3I/AAAAAAAAAjg/3pRPk76mhAAKYAy9HjNa7tkNPAkOf0r3wCLcBGAs/s1600/schemaCubo2.png)
 Feito pelo software Modrian. O campo Quantidade representa a quantidade de movimentos dos produtos de entrada e saída, o campo Saldo representa o saldo do produto em estoque.
 
+![](https://1.bp.blogspot.com/-exxcJ1o8WKg/WV1wjz9jvEI/AAAAAAAAAkI/b2vg0l0J-PQBNZC9WGOcGkn9r6ro_V_gwCLcBGAs/s1600/cuboAlmoxarifado.png)
+Feito pela ferramenta de Business Intelligence do Pentaho.
+
+![](https://2.bp.blogspot.com/-jOoo5aqtmJQ/WV1wjyVYNhI/AAAAAAAAAkE/xP04zb24YSEwJ0Md4rRC7KTGwJ87UYFMACLcBGAs/s1600/cuboFUncionario.png)
+Feito pela ferramenta de Business Intelligence do Pentaho.
 
 ## Implementação dos Dashboards
 ![](https://1.bp.blogspot.com/-2AOtZIx9az8/WV1qoMiX0TI/AAAAAAAAAjA/_77HS5hfNfk5OEWFardaXU0pfv9pBXR7gCLcBGAs/s1600/dash1.png)
